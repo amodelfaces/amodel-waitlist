@@ -53,7 +53,7 @@
   .or { width: 100%; display: flex; align-items: center; gap: 14px; margin: 14px 0; font-size: 13px; color: #9A9490; }
   .or::before, .or::after { content: ""; flex: 1; height: 1px; background: var(--line); }
   .gwrap { width: 100%; display: flex; justify-content: center; }
-  .gbtn { width: 100%; height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 500 16px Archivo, sans-serif; color: var(--ink);
+  .gbtn { width: 100%; height: 58px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 500 16px Archivo, sans-serif; color: var(--ink);
     background: #fff; border: 1px solid #D6D2CE; border-radius: 10px; cursor: pointer; }
   .gbtn:hover { background: #FAF9F8; }
 
@@ -200,24 +200,27 @@
   });
 
   // Google: one click, takes the email from the Google account
+  // Our own button keeps the page's size and style; Google's popup only asks for the email.
+  let gClient = null;
   if (GOOGLE_CLIENT_ID) {
     const sc = document.createElement("script");
     sc.src = "https://accounts.google.com/gsi/client"; sc.async = true;
     sc.onload = () => {
-      google.accounts.id.initialize({ client_id: GOOGLE_CLIENT_ID, callback: (res) => {
-        const p = JSON.parse(atob(res.credential.split(".")[1].replace(/-/g, "+").replace(/_/g, "/")));
-        join(p.email, "google");
+      gClient = google.accounts.oauth2.initTokenClient({ client_id: GOOGLE_CLIENT_ID, scope: "openid email", callback: async (res) => {
+        if (!res.access_token) { msg.textContent = "Google sign-up was cancelled."; return; }
+        try {
+          const u = await (await fetch("https://www.googleapis.com/oauth2/v3/userinfo", { headers: { Authorization: "Bearer " + res.access_token } })).json();
+          join(u.email, "google");
+        } catch { msg.textContent = "Something went wrong. Please try again."; }
       }});
-      const box = document.getElementById("gbtn"); box.innerHTML = "";
-      google.accounts.id.renderButton(box, { theme: "outline", size: "large", shape: "rectangular", text: "continue_with", locale: "en", width: Math.min(box.clientWidth, 400) });
     };
     document.head.appendChild(sc);
-  } else {
-    document.getElementById("gfake").addEventListener("click", () => {
-      if (DEMO) { joined(); return; }
-      msg.textContent = "Google sign-up isn't connected yet."; console.warn("Set GOOGLE_CLIENT_ID");
-    });
   }
+  document.getElementById("gfake").addEventListener("click", () => {
+    if (DEMO) { joined(); return; }
+    if (gClient) { gClient.requestAccessToken(); return; }
+    msg.textContent = GOOGLE_CLIENT_ID ? "One moment, Google is loading…" : "Google sign-up isn't connected yet.";
+  });
 
   document.getElementById("signin").addEventListener("click", (e) => {
     if (SIGNIN_URL) { e.currentTarget.href = SIGNIN_URL; return; }
