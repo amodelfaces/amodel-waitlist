@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+ <clipPath id="sq_rH"><rect width="512" height="512" rx="116"/></clipPath>
+ <linearGradient id="bg_rH" x1=".15" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#FF8CC3"/><stop offset="1" stop-color="#D0145F"/></linearGradient>
+ <radialGradient id="hi_rH" cx=".22" cy=".08" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="dk_rH" cx=".32" cy=".22" r=".9"><stop offset="0" stop-color="#7A2D52"/><stop offset=".5" stop-color="#3A0B20"/><stop offset="1" stop-color="#16030B"/></radialGradient>
+ <radialGradient id="wt_rH" cx=".32" cy=".18" r=".95"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".65" stop-color="#FFEAF4"/><stop offset="1" stop-color="#F5BCD9"/></radialGradient>
+ <linearGradient id="lidW_rH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4F9"/><stop offset="1" stop-color="#FBD9EA"/></linearGradient>
+ <linearGradient id="gl_rH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <filter id="sh_rH" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#6E0B3E" flood-opacity=".42"/></filter>
+</defs>
+<g clip-path="url(#sq_rH)">
+ <rect width="512" height="512" fill="url(#bg_rH)"/><rect width="512" height="512" fill="url(#hi_rH)"/>
+ <g filter="url(#sh_rH)" fill="url(#wt_rH)"><path d="M104 560 L104 262 C104 146 226 140 238 238 Q256 266 274 238 C286 140 408 146 408 262 L408 560 Z"/></g>
+ <g fill="url(#gl_rH)"><path d="M104 560 L104 262 C104 146 226 140 238 238 Q256 266 274 238 C286 140 408 146 408 262 L408 560 Z"/></g>
+ <clipPath id="srH0"><path d="M155 326 L237 340 L237 375 L155 375 Z"/></clipPath><ellipse clip-path="url(#srH0)" cx="196" cy="340" rx="36" ry="30" fill="#4A1029"/><clipPath id="srH1"><path d="M275 340 L357 326 L357 375 L275 375 Z"/></clipPath><ellipse clip-path="url(#srH1)" cx="316" cy="340" rx="36" ry="30" fill="#4A1029"/>
+ <rect x="3" y="3" width="506" height="506" rx="113" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="4"/>
+</g></svg>
