@@ -140,15 +140,15 @@
     <div class="done" id="done">
       <p class="ok"><span>✓</span>You're on the list. We'll email you when your spot opens.</p>
       <div class="offer">
-        <h3>Want to skip the line? Become a founding member for $1.</h3>
+        <h3>Want to skip the line? Become a founding member for a $1.99 deposit.</h3>
         <p>Only for the first 100 boutiques.</p>
         <ul>
           <li>First in line when we open</li>
-          <li>40% off your plan, for life</li>
-          <li>Fully refundable, anytime</li>
+          <li>40% off your first year</li>
+          <li>Deposit fully refundable, anytime</li>
         </ul>
         <div class="row">
-          <a class="btn" id="pay" href="#">Reserve my spot · $1</a>
+          <a class="btn" id="pay" href="#">Reserve my spot · $1.99</a>
           <button class="skip" type="button" id="skip">No thanks, just the waitlist</button>
         </div>
       </div>
@@ -169,7 +169,7 @@
 <script>
   // ---- Settings: fill before going live ----
   const FORM_ENDPOINT = "https://formspree.io/f/xeakejvj"; // where emails are sent (POST, JSON), e.g. a Formspree endpoint
-  const PAY_LINK = "";      // the $1 Stripe Payment Link (created by the owner in Stripe)
+  const PAY_LINK = "";      // the $1.99 deposit Stripe Payment Link (created by the owner in Stripe)
   const GOOGLE_CLIENT_ID = "367183989144-g3go1pqbh807hn2glt9241qu608cmnei.apps.googleusercontent.com"; // Google sign-in client ID (Google Cloud console); fills the "Join with Google" button
   const SIGNIN_URL = "";    // where "Sign in" goes once the app is live
   const JOINED = 0;         // real number of sign-ups; at 50+ the line under the stars becomes "Used by N+ boutiques"
