@@ -76,6 +76,15 @@
  ]
 }
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to turn a flat lay into an on-model photo with AModel",
+ "description":"Three steps for a boutique to turn a flat-lay or hanger photo of a garment into a store-ready on-model photo, with the garment unchanged.",
+ "step":[
+  {"@type":"HowToStep","position":1,"name":"Upload your photo","url":"https://amodelfaces.com/#step-1","text":"Take one clear phone photo of the garment on its own: laid flat on a plain, light surface or on a hanger, in daylight, flash off, phone straight above, wrinkles smoothed. Add a close-up of any print, button or label you want kept exact."},
+  {"@type":"HowToStep","position":2,"name":"We put it on a model","url":"https://amodelfaces.com/#step-2","text":"AModel generates an AI model wearing your garment. Color, print, fabric, length and details are kept from your photo; only the model, pose and setting are new. You get front, back, side, detail and lifestyle shots."},
+  {"@type":"HowToStep","position":3,"name":"Post it","url":"https://amodelfaces.com/#step-3","text":"Use the photos on your website or Shopify listing, as a 4:5 Instagram carousel, or as a 9:16 TikTok or Reels photo post. Label AI images where a platform asks."}
+ ]}
+</script>
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -197,13 +206,33 @@
 
   .more { max-width: 880px; margin: 0 auto; padding: 72px 24px 56px; }
   .more h2 { font-size: 30px; font-weight: 800; letter-spacing: -.02em; margin: 0 0 20px; }
-  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0 0 56px; padding: 0; list-style: none; counter-reset: s; }
-  .steps li { background: var(--panel); border-radius: 14px; padding: 20px; font-size: 15px; line-height: 1.55; color: var(--muted); counter-increment: s; }
-  .steps li b { display: block; color: var(--ink); font-size: 17px; margin-bottom: 6px; }
-  .steps li b::before { content: counter(s) ". "; color: var(--brand); }
-  .steps .ico { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; background: #FBE4EE; color: var(--brand); margin-bottom: 14px; }
-  .steps .ico svg { width: 22px; height: 22px; }
-  @media (min-width: 901px) { .right { -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%); mask-image: linear-gradient(to bottom, #000 78%, transparent 100%); } }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 0 0 56px; padding: 0; list-style: none; }
+  .flip { perspective: 1400px; cursor: pointer; }
+  .flip .inner { display: grid; height: 100%; transition: transform .6s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; }
+  .flip.on .inner { transform: rotateY(180deg); }
+  .flip .face { grid-area: 1 / 1; border-radius: 18px; padding: 22px; backface-visibility: hidden; -webkit-backface-visibility: hidden; display: flex; flex-direction: column; }
+  .flip .front { color: var(--ink); min-height: 400px; }
+  .flip .back { transform: rotateY(180deg); background: #fff; border: 6px solid var(--c); color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+  .flip:nth-child(1) { --c: #F8EEEF; } .flip:nth-child(2) { --c: #F4EEE9; } .flip:nth-child(3) { --c: #F1EDF0; }
+  .flip { --a: #A85A70; }
+  .flip .front { background: var(--c); }
+  .flip .num { font-size: 12px; font-weight: 700; letter-spacing: .14em; color: var(--a); }
+  .flip .art { flex: 1; display: flex; align-items: center; justify-content: center; padding: 10px 0 6px; }
+  .flip .art img { height: 190px; width: auto; display: block; }
+  .flip .front h3 { font-size: 24px; font-weight: 800; letter-spacing: -.02em; margin: 0 0 6px; color: var(--ink); }
+  .flip .front p { font-size: 14.5px; line-height: 1.5; color: var(--muted); margin: 0 0 16px; }
+  .flip .go, .flip .bk { align-self: flex-start; font: inherit; font-size: 13px; font-weight: 700; border-radius: 99px; padding: 7px 14px; cursor: pointer; }
+  .flip .go { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .flip .go:hover { border-color: var(--a); color: var(--a); }
+  .flip .back h3 { color: var(--ink); font-size: 18px; font-weight: 800; margin: 4px 0 8px; }
+  .flip .back p { margin: 0 0 10px; }
+  .flip .back ul { margin: 0 0 14px; padding-left: 18px; }
+  .flip .back li { margin-bottom: 4px; }
+  .flip .back li::marker { color: var(--a); }
+  .flip .bk { margin-top: auto; background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .flip .bk:hover { border-color: var(--a); color: var(--a); }
+  .flip :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { .flip .inner { transition: none; } }
   .faq details { border-top: 1px solid var(--line); padding: 16px 0; }
   .faq details:last-child { border-bottom: 1px solid var(--line); }
   .faq summary { cursor: pointer; font-weight: 600; font-size: 17px; list-style: none; }
@@ -212,7 +241,7 @@
   .faq p { margin: 10px 0 0; color: var(--muted); line-height: 1.6; }
   .foot { max-width: 880px; margin: 0 auto; padding: 24px 24px 48px; font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 20px; }
   .foot a { color: var(--muted); }
-  @media (max-width: 700px) { .steps { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } .flip .front { min-height: 360px; } }
 </style>
 </head>
 <body>
@@ -268,9 +297,75 @@
 <section class="more">
   <h2>How it works</h2>
   <ol class="steps">
-    <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><b>Upload your photo</b>A flat lay or hanger shot of the new arrival.</li>
-    <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6a2 2 0 1 1 2 2c-1 0-2 .7-2 1.7V11"/><path d="M12 11 3 17.2A1 1 0 0 0 3.6 19h16.8a1 1 0 0 0 .6-1.8L12 11z"/></svg></span><b>We put it on a model</b>AModel generates a model wearing your garment, unchanged.</li>
-    <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14"/><path d="M21 3l-7 18-4-7-7-4 18-7z"/></svg></span><b>Post it</b>Get a store-ready on-model photo for your site and socials.</li>
+    <li class="flip" id="step-1">
+      <div class="inner">
+        <div class="face front">
+          <span class="num">STEP 01</span>
+          <div class="art" aria-hidden="true"><img src="img/step1.webp" alt="" width="349" height="560" loading="lazy"></div>
+          <h3>Upload your photo</h3>
+          <p>A flat lay or hanger shot of the new arrival.</p>
+          <button type="button" class="go" aria-expanded="false" aria-controls="step-1-guide">See how &rarr;</button>
+        </div>
+        <div class="face back" id="step-1-guide">
+          <span class="num">STEP 01</span>
+          <h3>How to take the photo</h3>
+          <p>Any phone works. One clear photo of the garment on its own is enough.</p>
+          <ul>
+            <li>Lay it flat on a plain, light surface, or hang it on a door.</li>
+            <li>Shoot in daylight near a window. Turn the flash off.</li>
+            <li>Hold the phone straight above and fill the frame.</li>
+            <li>Smooth out wrinkles and fold the sleeves in neatly.</li>
+            <li>Add a close-up of a print, button or label you want kept exact.</li>
+          </ul>
+          <button type="button" class="bk">&larr; Back</button>
+        </div>
+      </div>
+    </li>
+    <li class="flip" id="step-2">
+      <div class="inner">
+        <div class="face front">
+          <span class="num">STEP 02</span>
+          <div class="art" aria-hidden="true"><img src="img/step2.webp" alt="" width="390" height="560" loading="lazy"></div>
+          <h3>We put it on a model</h3>
+          <p>AModel generates a model wearing your garment, unchanged.</p>
+          <button type="button" class="go" aria-expanded="false" aria-controls="step-2-guide">See how &rarr;</button>
+        </div>
+        <div class="face back" id="step-2-guide">
+          <span class="num">STEP 02</span>
+          <h3>What AModel changes, and what it keeps</h3>
+          <p>AModel generates a model wearing your garment. Only the model, pose and setting are new.</p>
+          <ul>
+            <li>Kept from your photo: color, print, fabric, length and details.</li>
+            <li>Shots a listing needs: front, back, side, a detail close-up and a lifestyle photo.</li>
+            <li>The model is AI-generated, not a real person, so there is no model booking or release.</li>
+          </ul>
+          <button type="button" class="bk">&larr; Back</button>
+        </div>
+      </div>
+    </li>
+    <li class="flip" id="step-3">
+      <div class="inner">
+        <div class="face front">
+          <span class="num">STEP 03</span>
+          <div class="art" aria-hidden="true"><img src="img/step3.webp" alt="" width="280" height="560" loading="lazy"></div>
+          <h3>Post it</h3>
+          <p>Get a store-ready on-model photo for your site and socials.</p>
+          <button type="button" class="go" aria-expanded="false" aria-controls="step-3-guide">See how &rarr;</button>
+        </div>
+        <div class="face back" id="step-3-guide">
+          <span class="num">STEP 03</span>
+          <h3>Where to use the photos</h3>
+          <p>You get store-ready images you can post the same day the piece arrives.</p>
+          <ul>
+            <li>Website or Shopify: the front shot as the main image, the rest in the gallery.</li>
+            <li>Instagram: a 4:5 carousel from flat lay to on-model.</li>
+            <li>TikTok and Reels: a 9:16 photo post or slideshow.</li>
+            <li>Some platforms ask you to label AI images. Follow each platform&#x27;s rules.</li>
+          </ul>
+          <button type="button" class="bk">&larr; Back</button>
+        </div>
+      </div>
+    </li>
   </ol>
   <h2>Questions</h2>
   <div class="faq">
@@ -361,6 +456,22 @@
   });
   document.getElementById("skip").addEventListener("click", () => {
     document.querySelector(".offer").style.display = "none";
+  });
+</script>
+<script>
+  document.querySelectorAll('.flip').forEach(function (card) {
+    var front = card.querySelector('.front'), back = card.querySelector('.back'), go = card.querySelector('.go');
+    function set(on, kb) {
+      card.classList.toggle('on', on);
+      go.setAttribute('aria-expanded', on);
+      front.inert = on; back.inert = !on;
+      if (kb) (on ? card.querySelector('.bk') : go).focus({ preventScroll: true });
+    }
+    back.inert = true;
+    card.addEventListener('click', function (e) {
+      if (window.getSelection && String(window.getSelection())) return;
+      set(!card.classList.contains('on'), e.detail === 0);
+    });
   });
 </script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fe14d909e4284be79310696772ba066b"}'></script>
