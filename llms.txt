@@ -1,0 +1,10 @@
+# AModel
+
+> AModel turns a boutique's flat-lay or hanger photo of a garment into a store-ready on-model photo. The garment stays exactly as it is; only the model and setting are generated. Built for small US women's clothing boutiques that post new arrivals every week and don't want to book a model or studio.
+
+Status: coming soon (waitlist open). Founding members can reserve a spot with a $1.99 deposit and get 40% off their first year.
+
+- [Waitlist and product overview](https://amodelfaces.com/): what AModel does, before/after example, join the waitlist
+- [Privacy](https://amodelfaces.com/privacy.html)
+- Instagram: https://www.instagram.com/amodel.faces/
+- TikTok: https://www.tiktok.com/@amodel.faces
