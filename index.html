@@ -208,7 +208,8 @@
   .more { max-width: 1232px; margin: 0 auto; padding: 72px 24px 56px; }
   .faq p { max-width: 72ch; }
   @media (min-width: 901px) { .more, .foot { max-width: none; padding-left: max(56px, calc(26.744% - 280px)); padding-right: max(56px, calc((46.512% - min(46.512% - 112px, 520px, (100vh - 210px) * .8125)) / 2)); } }
-  @media (min-width: 901px) { .right::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 45%; z-index: 0; pointer-events: none; background: linear-gradient(to bottom, rgba(255,255,255,0), #fff); } }
+  .right::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 45%; z-index: 0; pointer-events: none; background: linear-gradient(to bottom, rgba(255,255,255,0), #fff); }
+  @media (max-width: 900px) { .right::after { height: 30%; } }
   .more h2 { font-size: 30px; font-weight: 800; letter-spacing: -.02em; margin: 0 0 20px; }
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 0 0 56px; padding: 0; list-style: none; }
   .flip { perspective: 1400px; cursor: pointer; }
@@ -246,7 +247,17 @@
   .faq p { margin: 10px 0 0; color: var(--muted); line-height: 1.6; }
   .foot { max-width: 1232px; margin: 0 auto; padding: 24px 24px 48px; font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 20px; }
   .foot a { color: var(--muted); }
-  @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } .flip .front { min-height: 360px; } }
+  @media (max-width: 900px) {
+    .steps { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 24px; margin: 0 -24px 48px; padding: 4px 24px 10px; scrollbar-width: none; }
+    .steps::-webkit-scrollbar { display: none; }
+    .flip { flex: 0 0 min(84%, 340px); scroll-snap-align: start; }
+    .flip .front { min-height: 0; }
+    .flip .art { height: auto; min-height: 190px; flex: 1; }
+    .flip .art img { height: 210px; }
+    .foot { flex-direction: column; gap: 10px; }
+  }
+  .swipe { display: none; font-size: 13px; color: var(--muted); margin: -10px 0 14px; }
+  @media (max-width: 900px) { .swipe { display: block; } }
 </style>
 </head>
 <body>
@@ -301,6 +312,7 @@
 
 <section class="more">
   <h2>How it works</h2>
+  <p class="swipe">Swipe to see all 3 steps &rarr;</p>
   <ol class="steps">
     <li class="flip" id="step-1">
       <div class="inner">
