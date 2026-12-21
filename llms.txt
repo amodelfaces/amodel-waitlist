@@ -1,13 +1,14 @@
-# AModel
+# amodelfaces
 
-> AModel turns a boutique's flat-lay or hanger photo of a garment into a store-ready on-model photo. The garment stays exactly as it is; only the model and setting are generated. Built for small US women's clothing boutiques that post new arrivals every week and don't want to book a model or studio.
+> amodelfaces (logo: AModel) turns the product photos in a clothing boutique's Shopify store into designed Instagram posts with captions. The clothes are never redrawn. The owner approves every post.
 
-Status: coming soon (waitlist open). Founding members can reserve a spot with a $1.99 deposit and get 40% off their first year.
+- For: small clothing boutiques in the US that use Shopify
+- What it makes: the post image in one of 12 looks (Clean, Magazine, Bold, Collage) and three captions to choose from
+- Posting: the owner posts it. Posting to Instagram from amodelfaces is in early access
+- Try it: send a shop link and get 3 free posts by email. No public price yet
 
-- [Waitlist and product overview](https://amodelfaces.com/): what AModel does, before/after example, join the waitlist
-- [How to turn a flat lay into an on-model photo](https://amodelfaces.com/flat-lay-to-on-model-photo.html): options for boutiques and how to shoot a flat lay that converts well
-- [AI on-model photos for clothing boutiques](https://amodelfaces.com/ai-model-photos-for-boutiques.html): what they are, when they make sense, what to watch for
-- [Ways to shoot boutique product photos](https://amodelfaces.com/boutique-product-photo-options.html): owner as model, hired model, mannequin, flat lay and AI compared
-- [Privacy](https://amodelfaces.com/privacy.html)
-- Instagram: https://www.instagram.com/amodel.faces/
-- TikTok: https://www.tiktok.com/@amodel.faces
+## Pages
+- [Home](https://amodelfaces.com/)
+- [Boutique captions for Instagram, ready to copy](https://amodelfaces.com/boutique-captions-for-instagram.html): Copy 135 boutique captions for Instagram: new arrivals, dresses, denim, knits, fit, restocks and sales. Plus what 170 real shop captions leave out.
+- [How to post Shopify products on Instagram](https://amodelfaces.com/how-to-post-shopify-products-on-instagram.html): Post by hand, design in Canva, tag products, use an auto-post app, or approve finished posts. What each way asks of you, compared for clothing shops.
+- [Boutique Instagram post ideas from photos you already have](https://amodelfaces.com/boutique-instagram-post-ideas.html): 30 Instagram post ideas for clothing boutiques, using product photos you already have. Each has a caption starter, plus a one-month calendar to copy.
