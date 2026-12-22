@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shopify Product Photos Into Instagram Posts | amodelfaces</title>
 <meta name="description" content="For clothing boutiques: amodelfaces turns your Shopify product photos into designed Instagram posts with captions. See 3 free posts from your own shop.">
 <meta name="google-site-verification" content="RAaKSkC4KpdObHMZNiuhSLnbhw3wgaLIK7qjiZYmKEc">
 <meta name="msvalidate.01" content="A715CB41C52D80F6E65E0BD54804E1E7">
+<meta name="theme-color" content="#fbf1ee">
 <link rel="canonical" href="https://amodelfaces.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="amodelfaces">
@@ -21,101 +22,157 @@
 <link rel="icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/looks/hero_cover.jpg" fetchpriority="high">
 <style>
-/* stand-ins the same width as the web fonts, so nothing jumps when they arrive */
-@font-face{font-family:"Archivo wait";src:local("Arial"),local("Roboto");size-adjust:98.1%;ascent-override:89.7%;descent-override:21.4%;line-gap-override:0%}@font-face{font-family:"Bodoni wait";src:local("Georgia");size-adjust:103.2%;ascent-override:109.4%;descent-override:38.7%;line-gap-override:0%}
-:root{--ink:#1a1918;--mut:#6b6461;--line:#e4e0da;--paper:#faf8f4;--card:#fff;--pink:#c2185b;--serif:"Bodoni Moda","Bodoni wait",Didot,"Bodoni MT",Georgia,serif}
-*{box-sizing:border-box;margin:0}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font:17px/1.55 Archivo,"Archivo wait",system-ui,sans-serif;color:var(--ink);background:var(--card)}img{display:block;max-width:100%;height:auto}a{color:inherit}
+@font-face{font-family:"Archivo wait";src:local("Arial"),local("Roboto");size-adjust:98.1%;ascent-override:89.7%;descent-override:21.4%;line-gap-override:0%}
+:root{--ink:#1a1918;--mut:#6f6763;--line:#eadfdb;--blush:#fbf1ee;--rose:#f6dde3;--pink:#c2185b;--wine:#4a1a2d;--card:#fff;--r:22px;--serif:"Bodoni Moda",Didot,Georgia,serif;--sans:Archivo,"Archivo wait",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{font:17px/1.5 var(--sans);color:var(--ink);background:var(--blush);overflow-x:hidden}img{display:block;max-width:100%;height:auto}a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #f0a5c3;outline-offset:2px}
 .w{width:min(1200px,100%);margin:0 auto;padding-inline:32px}
-h1,h2{font-family:var(--serif);font-weight:400;font-variation-settings:"opsz" 24;letter-spacing:-.025em;text-wrap:balance}h1{font-size:clamp(44px,5.4vw,76px);line-height:1.02}h2{font-size:clamp(36px,4.4vw,60px);line-height:1.04}h3{font-size:19px;font-weight:600}
-p{text-wrap:pretty}.mut{color:var(--mut)}:focus-visible{outline:3px solid #f0a5c3;outline-offset:2px}
-header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}header .w{display:flex;align-items:center;justify-content:space-between;height:68px}header img{height:58px;width:auto;margin-left:-14px}nav{display:flex;align-items:center;gap:28px;font-size:16px}nav a{text-decoration:none}nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:0;border-radius:6px;background:var(--pink);color:#fff;font:600 17px Archivo,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}.btn:hover{background:#a3134c}.btn:disabled{opacity:.6}nav .btn{min-height:44px;padding:0 18px;font-size:16px}
+h1,h2{font-weight:800;letter-spacing:-.035em;text-wrap:balance}h1{font-size:clamp(40px,5.2vw,72px);line-height:1}h2{font-size:clamp(32px,3.8vw,52px);line-height:1.04}h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+em{font:italic 400 1.04em/1 var(--serif);letter-spacing:-.02em;color:var(--pink)}p{text-wrap:pretty}.mut{color:var(--mut)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 10px 0 26px;border:0;border-radius:99px;background:linear-gradient(135deg,#d81b6a,#8e1446);color:#fff;font:700 17px var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(142,20,70,.8);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 18px 34px -14px rgba(142,20,70,.9)}.btn:active{transform:none}.btn:disabled{opacity:.6;cursor:default}
+.btn i{font-style:normal;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff;color:var(--pink);border-radius:99px;padding:9px 14px}
+.btn.sm{min-height:44px;padding:0 6px 0 18px;font-size:15px;gap:10px}.btn.sm i{padding:6px 10px;font-size:11px}
+.btn.full{width:100%;justify-content:center;padding:0 24px}
+.pill{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border:1px solid #e3cfd0;border-radius:99px;background:rgba(255,255,255,.7);font:500 15px var(--sans);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}
+.pill:hover{border-color:var(--ink)}.pill[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,241,238,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}header .w{display:flex;align-items:center;justify-content:space-between;height:68px}header img{height:56px;width:auto;margin-left:-14px}
+nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}nav a{text-decoration:none}nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:5px}
 /* hero */
-.hero{display:grid;grid-template-columns:1.02fr 1fr;gap:64px;align-items:center;padding-block:56px 72px}.lead{font-size:20px;line-height:1.5;color:var(--mut);max-width:30em;margin:24px 0 30px}
-.fine{font-size:15px;color:var(--mut);margin-top:12px}
-.try{display:grid;grid-template-columns:132px minmax(0,410px);gap:18px;justify-content:end;align-items:end}.try figcaption{font-size:14px;color:var(--mut);margin-bottom:8px}.orig img{width:132px}.big{aspect-ratio:4/5;background:var(--paper);overflow:hidden;box-shadow:0 26px 60px -30px rgba(40,25,15,.5)}.big img{width:100%;height:100%;object-fit:cover}.big img.new{animation:in .35s ease-out}@keyframes in{from{opacity:.2}}
-.picks{grid-column:2;display:flex;flex-wrap:wrap;gap:8px}.chip{min-height:44px;padding:0 16px;border:1px solid #bdb6ae;border-radius:99px;background:#fff;color:var(--ink);font:500 16px Archivo,sans-serif;cursor:pointer}.chip:hover{border-color:var(--ink)}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}.cards li{border-top:1px solid var(--ink);padding-top:18px}.cards h3{font-size:22px;line-height:1.3}.cards a{text-decoration:none}.cards a:hover{text-decoration:underline;text-underline-offset:5px}.cards p{color:var(--mut);margin-top:6px}
+.hero{position:relative;overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}.hero:before{width:620px;height:620px;right:-140px;top:-160px;background:radial-gradient(circle,#f8cfdc 0,rgba(248,207,220,0) 68%)}.hero:after{width:420px;height:420px;left:-160px;bottom:-140px;background:radial-gradient(circle,#fde2d3 0,rgba(253,226,211,0) 70%)}
+.hero .w{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;min-height:calc(100svh - 68px);padding-block:24px 48px}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 8px;border-radius:99px;background:#fff;font-size:14px;font-weight:600;box-shadow:0 4px 14px -8px rgba(74,26,45,.4)}.tag b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--rose);font-size:13px}
+.hero h1{margin:22px 0 18px}.lead{font-size:19px;color:var(--mut);max-width:27em;margin-bottom:30px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:14px;color:var(--mut)}.trust span:before{content:"✓";color:var(--pink);font-weight:700;margin-right:6px}
+/* the phone */
+.stage{position:relative;display:grid;justify-items:center;gap:18px}
+.phone{position:relative;width:min(340px,78vw);border-radius:44px;background:#151313;padding:12px;box-shadow:0 50px 90px -40px rgba(74,26,45,.55),0 0 0 1px rgba(0,0,0,.05)}
+.screen{border-radius:33px;overflow:hidden;background:#fff}
+.ig{display:flex;align-items:center;gap:10px;padding:14px 14px 10px;font-size:13px;font-weight:600}.ig .av{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#f9b3c6,#c2185b);padding:2px}.ig .av span{display:block;width:100%;height:100%;border-radius:50%;background:#fff url(icon.svg) center/70% no-repeat}.ig small{display:block;font-weight:400;color:var(--mut);font-size:11px}.ig .dots{margin-left:auto;letter-spacing:2px;color:var(--mut)}
+.post{position:relative;aspect-ratio:4/5;background:#f2ece8;overflow:hidden}.post img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.post img.in{animation:fadein .45s ease}@keyframes fadein{from{opacity:0}}
+.post .bar{position:absolute;left:12px;right:12px;bottom:10px;height:3px;display:flex;gap:4px}.post .bar i{flex:1;border-radius:3px;background:rgba(255,255,255,.45);overflow:hidden}.post .bar i.on:after{content:"";display:block;height:100%;background:#fff;animation:fill var(--t,3.2s) linear forwards}.post .bar i.done{background:#fff}
+@keyframes fill{from{width:0}to{width:100%}}
+.cap{padding:11px 14px 16px;font-size:13px;line-height:1.4}.cap b{font-weight:700;margin-right:5px}.cap .acts{display:flex;gap:14px;font-size:19px;margin-bottom:6px;line-height:1}
+.float{position:absolute;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:16px;background:#fff;font-size:13px;font-weight:600;box-shadow:0 18px 36px -18px rgba(74,26,45,.45);white-space:nowrap}.float b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#e9f4e4;color:#3d7a2a;font-size:13px}
+.f1{left:-30%;top:34%}.f2{right:-22%;top:60%}.f3{left:-40%;bottom:-3%}
+.orig{position:absolute;right:-18%;top:-2%;width:112px;padding:7px 7px 9px;background:#fff;border-radius:14px;box-shadow:0 18px 36px -18px rgba(74,26,45,.5);transform:rotate(4deg)}.orig img{border-radius:9px;aspect-ratio:2/3;object-fit:cover}.orig span{display:block;margin-top:6px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+.picks{display:flex;gap:8px;max-width:100%;overflow-x:auto;padding:4px 2px;scrollbar-width:none}.picks::-webkit-scrollbar{display:none}
+.hint{font-size:13px;color:var(--mut)}
 /* sections */
-section{padding-block:96px}.paper{background:var(--paper)}.top{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:40px}.top p{max-width:34em;color:var(--mut);margin-top:16px}.filters{display:flex;flex-wrap:wrap;gap:8px}
-.looks{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 24px;list-style:none;padding:0}.looks img{width:100%;aspect-ratio:4/5;object-fit:cover}.looks span{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:10px;font-size:16px;font-weight:500}.looks small{font-size:15px;font-weight:400;color:var(--mut)}
-.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}.steps li{border-top:1px solid var(--ink);padding-top:18px}.steps b{display:block;font:400 34px/1 var(--serif);margin-bottom:26px}.steps p{color:var(--mut);margin-top:6px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}.edit{display:grid;grid-template-columns:1fr 1fr;gap:16px}.list{list-style:none;padding:0;margin-top:28px}.list li{padding:16px 0;border-top:1px solid var(--line)}.list li:last-child{border-bottom:1px solid var(--line)}.list p{color:var(--mut)}
-.wine{background:#4a1a2d;color:#fff}.wine .two{align-items:start}.wine .list{margin-top:0}.wine .list li{border-color:#7a4a5d}.wine .list p,.side p{color:#e8d3db}.side p{margin-top:22px;font-size:19px;max-width:28em}
-details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{padding:20px 0;font-size:19px;font-weight:600;cursor:pointer}details p{padding:0 0 22px;max-width:44em;color:var(--mut)}.faq{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}
-.end{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center}.end .mut{margin-top:18px;max-width:30em}
-form{display:grid;gap:14px;max-width:470px}label{display:grid;gap:6px;font-size:15px;font-weight:600}input{height:52px;width:100%;padding:0 14px;font:17px Archivo,sans-serif;color:var(--ink);background:#fff;border:1px solid #bdb6ae;border-radius:6px}.msg{font-size:16px;font-weight:500;color:#a3341b}.msg:empty{display:none}.ok{max-width:470px;padding:20px 22px;background:#eef1e2;border-radius:6px}.ok b{display:block;font-size:19px}
-footer{border-top:1px solid var(--line);padding-block:28px;font-size:15px;color:var(--mut)}footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
-@media(max-width:1000px){.hero,.two,.faq,.end{grid-template-columns:minmax(0,1fr);gap:44px}.try{justify-content:start}.looks{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:640px){.cards{grid-template-columns:1fr;gap:28px}.w{padding-inline:20px}nav a:not(.btn){display:none}.hero{padding-block:36px 56px;gap:40px}section{padding-block:68px}.try{grid-template-columns:86px minmax(0,1fr);gap:12px}.orig img{width:86px}.picks{grid-column:1/-1}.looks{grid-template-columns:1fr 1fr;gap:24px 12px}.looks small{display:none}.steps{grid-template-columns:1fr;gap:32px}.steps b{margin-bottom:12px}.btn{width:100%}nav .btn{width:auto}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.big img{animation:none}}
+section{padding-block:96px}.white{background:#fff}.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}.head p{color:var(--mut);margin-top:10px;max-width:30em}
+.filters{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px}.filters::-webkit-scrollbar{display:none}
+.looks{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.looks button{display:block;width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer}
+.looks figure{position:relative;border-radius:18px;overflow:hidden;background:#eee;box-shadow:0 18px 40px -28px rgba(74,26,45,.6);transition:transform .2s}.looks img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.looks button:hover figure{transform:translateY(-4px)}.looks figure:after{content:"Use this look";position:absolute;left:10px;right:10px;bottom:10px;padding:9px 0;border-radius:99px;background:rgba(255,255,255,.92);font-size:13px;font-weight:700;text-align:center;opacity:0;transform:translateY(6px);transition:.2s}
+.looks button:hover figure:after,.looks button:focus-visible figure:after{opacity:1;transform:none}
+.looks span{display:block;margin-top:10px;font-size:15px;font-weight:600}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.steps li{border-radius:var(--r);background:var(--blush);padding:26px;display:flex;flex-direction:column;gap:6px}.steps li>p{color:var(--mut);font-size:16px}
+.steps .vis{height:190px;margin-bottom:18px;border-radius:16px;background:#fff;display:grid;place-items:center;position:relative;overflow:hidden}
+.steps .n{font-size:13px;font-weight:700;color:var(--pink);letter-spacing:.06em}
+.field{width:82%;display:flex;align-items:center;gap:10px;height:48px;padding:0 6px 0 16px;border:1px solid var(--line);border-radius:99px;font-size:14px;color:var(--mut)}.field b{margin-left:auto;padding:9px 14px;border-radius:99px;background:var(--ink);color:#fff;font-size:12px}
+.minis{display:flex;gap:8px}.minis img{width:72px;border-radius:10px;aspect-ratio:4/5;object-fit:cover}.minis img:nth-child(2){outline:3px solid var(--pink);outline-offset:2px;transform:translateY(-6px)}
+.ok-card{width:78%;border-radius:14px;border:1px solid var(--line);padding:14px;display:grid;gap:10px;font-size:13px}.ok-card .row{display:flex;gap:10px;align-items:center}.ok-card img{width:44px;border-radius:8px;aspect-ratio:4/5;object-fit:cover}.ok-card .go{display:flex;gap:8px}.ok-card .go span{flex:1;text-align:center;padding:9px;border-radius:99px;border:1px solid var(--line);font-weight:600}.ok-card .go span:last-child{background:var(--pink);border-color:var(--pink);color:#fff}
+.checks{background:var(--wine);color:#fff;border-radius:32px;padding:56px;display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:center}.checks p{color:#ecd3dc;margin-top:14px}
+.checks ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}.checks li{display:flex;gap:12px;align-items:center;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.08);font-weight:600}.checks li b{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fff;color:var(--wine);font-size:17px}
+.guides{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.guides a{display:flex;flex-direction:column;gap:8px;height:100%;padding:26px;border-radius:var(--r);background:#fff;text-decoration:none;transition:transform .2s}.guides a:hover{transform:translateY(-3px)}.guides p{color:var(--mut);font-size:16px}.guides span{margin-top:auto;padding-top:10px;font-weight:700;color:var(--pink)}
+.faq{display:grid;grid-template-columns:1fr 1.7fr;gap:56px}details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{padding:20px 0;font-size:18px;font-weight:600;cursor:pointer}details p{padding:0 0 22px;max-width:44em;color:var(--mut)}
+.end{text-align:center;padding-block:110px;background:radial-gradient(ellipse at 50% 120%,#f8cfdc,rgba(248,207,220,0) 60%)}.end p{color:var(--mut);margin:16px auto 30px;max-width:28em}
+footer{padding-block:28px;font-size:14px;color:var(--mut);background:#fff}footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+/* sticky button on phones */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(rgba(251,241,238,0),var(--blush) 40%);display:none;transition:transform .25s}.dock.away{transform:translateY(110%)}
+/* the pop-up */
+dialog{border:0;padding:0;border-radius:28px;width:min(460px,calc(100% - 32px));background:#fff;color:var(--ink);box-shadow:0 40px 90px -30px rgba(40,10,25,.6)}dialog::backdrop{background:rgba(35,15,25,.45);backdrop-filter:blur(4px)}
+dialog[open]{animation:pop .25s ease-out}@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.dlg{padding:30px 28px 26px;position:relative}.x{position:absolute;right:14px;top:14px;width:40px;height:40px;border:0;border-radius:50%;background:var(--blush);font-size:20px;cursor:pointer}
+.dlg .pv{display:flex;gap:8px;margin-bottom:18px}.dlg .pv img{width:64px;border-radius:10px;aspect-ratio:4/5;object-fit:cover;box-shadow:0 10px 20px -12px rgba(74,26,45,.6)}.dlg .pv img:nth-child(1){transform:rotate(-5deg)}.dlg .pv img:nth-child(3){transform:rotate(5deg)}
+.dlg h2{font-size:30px}.dlg>p,.dlg form>p.sub{color:var(--mut);margin:8px 0 20px;font-size:16px}
+form{display:grid;gap:14px}label{display:grid;gap:6px;font-size:14px;font-weight:600}input{height:52px;width:100%;padding:0 16px;font:16px var(--sans);color:var(--ink);background:var(--blush);border:1px solid transparent;border-radius:14px}input:focus{outline:0;border-color:var(--pink);background:#fff}
+.msg{font-size:15px;font-weight:500;color:#a3341b}.msg:empty{display:none}.fine{font-size:13px;color:var(--mut);text-align:center}.fine a{color:inherit}
+.done{text-align:center;padding:10px 0 4px}.done b{display:grid;place-items:center;width:60px;height:60px;margin:0 auto 14px;border-radius:50%;background:#e9f4e4;color:#3d7a2a;font-size:28px}.done p{color:var(--mut);margin:8px 0 20px}
+/* tablet */
+@media(max-width:1000px){.hero .w{grid-template-columns:1fr;min-height:0;padding-block:28px 56px;gap:36px;text-align:center}.hero .copy{display:flex;flex-direction:column;align-items:center}.lead{margin-inline:auto}.trust{justify-content:center}
+ .looks{grid-template-columns:repeat(4,1fr)}.checks{grid-template-columns:1fr;padding:40px}.faq{grid-template-columns:1fr;gap:24px}.steps{grid-template-columns:1fr 1fr}.steps li:last-child{grid-column:1/-1}}
+/* phone */
+@media(max-width:640px){.w{padding-inline:18px}nav a:not(.btn){display:none}header .w{height:60px}header img{height:48px}
+ .hero .w{padding-block:18px 40px;gap:22px}.hero h1{font-size:clamp(34px,10vw,44px);margin:14px 0 12px}.lead{font-size:16px;margin-bottom:0}.hero .copy .btn,.trust{display:none}
+ .phone{width:min(300px,76vw);border-radius:38px;padding:9px}.screen{border-radius:30px}.orig{width:78px;right:-8%;top:-3%}.f1{left:-8%;top:44%}.f2{right:-8%;top:88%}.f3{display:none}.float{font-size:12px;padding:8px 11px}
+ .stage .picks{width:calc(100% + 36px);margin-inline:-18px;padding-inline:18px}
+ section{padding-block:64px}.looks{grid-template-columns:1fr 1fr;gap:14px}.looks figure:after{display:none}
+ .steps{grid-template-columns:1fr}.steps .vis{height:160px}.checks{padding:30px 22px;border-radius:24px}.checks ul{grid-template-columns:1fr}.guides{grid-template-columns:1fr}
+ .dock{display:block}body{padding-bottom:84px}
+ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:28px 28px 0 0}dialog[open]{animation:up .28s ease-out}@keyframes up{from{transform:translateY(40%)}}.dlg{padding:26px 20px calc(22px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 <!--ld--><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://amodelfaces.com/#org", "name": "amodelfaces", "alternateName": "AModel", "url": "https://amodelfaces.com/", "logo": "https://amodelfaces.com/img/seo/logo.png", "email": "amodelfaces@gmail.com", "sameAs": ["https://www.instagram.com/amodel.faces/", "https://www.tiktok.com/@amodel.faces"]}, {"@type": "WebSite", "@id": "https://amodelfaces.com/#site", "name": "amodelfaces", "alternateName": "AModel", "url": "https://amodelfaces.com/", "publisher": {"@id": "https://amodelfaces.com/#org"}}, {"@type": "Service", "@id": "https://amodelfaces.com/#service", "name": "amodelfaces", "serviceType": "Instagram posts made from Shopify product photos", "description": "For clothing boutiques: amodelfaces turns your Shopify product photos into designed Instagram posts with captions. See 3 free posts from your own shop.", "url": "https://amodelfaces.com/", "provider": {"@id": "https://amodelfaces.com/#org"}, "areaServed": "US", "audience": {"@type": "BusinessAudience", "name": "Clothing boutiques on Shopify"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is amodelfaces?", "acceptedAnswer": {"@type": "Answer", "text": "A tool for clothing boutiques on Shopify. It turns the product photos in your store into designed Instagram posts, each with three captions to choose from. You approve every post."}}, {"@type": "Question", "name": "Do you change my clothes?", "acceptedAnswer": {"@type": "Answer", "text": "No. We place, crop or cut out your own photos. The garment itself is never redrawn."}}, {"@type": "Question", "name": "Will it post without asking me?", "acceptedAnswer": {"@type": "Answer", "text": "No. You approve every post first."}}, {"@type": "Question", "name": "Can it post to Instagram for me?", "acceptedAnswer": {"@type": "Answer", "text": "That part is in early access. For now, expect to take the finished picture and caption and post them yourself."}}, {"@type": "Question", "name": "How is it different from Canva or an auto-post app?", "acceptedAnswer": {"@type": "Answer", "text": "In Canva you design each post yourself. An auto-post app shares products on a schedule. amodelfaces makes the design and caption from your own photos, then waits for your yes. See the ways compared."}}, {"@type": "Question", "name": "Which shops does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify stores that sell clothing, for now."}}, {"@type": "Question", "name": "Do I need to install anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. For your free posts we only need your shop link. We read the product pages anyone can already see."}}, {"@type": "Question", "name": "What if my photos are simple?", "acceptedAnswer": {"@type": "Answer", "text": "That's what the looks are for. A clear photo of the piece is enough to start."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Your first 3 posts are free. We'll show you the price before you pay for anything."}}]}]}</script>
 </head>
 <body>
-<header><div class="w"><a href="#top" aria-label="amodelfaces home"><img src="lockup.svg" alt="AModel"></a><nav><a href="#looks">Looks</a><a href="#how">How it works</a><a href="#guides">Guides</a><a href="#questions">Questions</a><a class="btn" href="#join">Get 3 free posts</a></nav></div></header>
+<header><div class="w"><a href="#top" aria-label="amodelfaces home"><img src="lockup.svg" alt="AModel" width="160" height="56"></a><nav><a href="#looks">Looks</a><a href="#how">How it works</a><a href="#guides">Guides</a><a class="btn sm" href="#get" data-open>Get 3 posts <i>Free</i></a></nav></div></header>
 <main id="top">
-<div class="w hero">
-  <div>
-    <h1>Your Shopify photos, made into Instagram posts worth stopping for</h1>
-    <p class="lead">amodelfaces is for clothing boutiques. It takes the product photos already in your Shopify store and turns them into designed Instagram posts, captions included. Your clothes are never redrawn.</p>
-    <a class="btn" href="#join">Get 3 free posts</a>
-    <p class="fine">Made from your own shop. No card needed.</p>
+<div class="hero"><div class="w">
+  <div class="copy">
+    <span class="tag"><b>🛍</b>For clothing boutiques on Shopify</span>
+    <h1>Your Shopify photos, made into Instagram posts <em>worth stopping for</em></h1>
+    <p class="lead">Pick a look. Captions are written for you. Your clothes are never redrawn.</p>
+    <a class="btn" href="#get" data-open>Get 3 free posts <i>Free</i></a>
+    <div class="trust"><span>Made from your own shop</span><span>No card</span><span>You approve every post</span></div>
   </div>
-  <div class="try">
-    <figure class="orig"><figcaption>One photo</figcaption><img src="img/brown_original.jpg" alt="Product photo of a brown tiered dress on a plain background" width="520" height="780"></figure>
-    <figure><figcaption>Your post</figcaption><div class="big"><img id="big" src="img/brown_cover.jpg" alt="The dress photo as a magazine cover Instagram post" width="720" height="900" fetchpriority="high"></div></figure>
-    <div class="picks" id="picks" role="group" aria-label="Try a look"><button class="chip" data-k="cover" aria-pressed="true">Cover</button><button class="chip" data-k="colour" aria-pressed="false">Color block</button><button class="chip" data-k="poster" aria-pressed="false">Poster</button><button class="chip" data-k="arch" aria-pressed="false">Arch</button></div>
+  <div class="stage">
+    <div class="phone" aria-label="Sample Instagram post made from one dress photo">
+      <div class="screen">
+        <div class="ig"><span class="av"><span></span></span><span>yourshop<small>Just posted</small></span><span class="dots">•••</span></div>
+        <div class="post" id="post"><img id="shot" src="img/looks/hero_cover.jpg" alt="The dress photo as a Cover look post" width="720" height="900"><div class="bar" id="bar"></div></div>
+        <div class="cap"><div class="acts" aria-hidden="true">♡ 💬 ➤</div><b>yourshop</b><span id="capt">Go on, give it a spin. Sizes S, M and L.</span></div>
+      </div>
+      <figure class="orig"><img src="img/looks/hero_photo.jpg" alt="The one product photo the posts are made from" width="360" height="540"><span>Your photo</span></figure>
+      <div class="float f1"><b>✓</b>3 captions ready</div>
+      <div class="float f2"><b>✓</b>Price checked</div>
+      <div class="float f3"><b>✓</b>Waiting for your OK</div>
+    </div>
+    <div class="picks" id="picks" role="group" aria-label="Try a look"></div>
+    <p class="hint">Tap a look. Same photo, new post.</p>
   </div>
-</div>
+</div></div>
 
-<section class="paper" id="looks"><div class="w">
-  <div class="top"><div><h2>Twelve Instagram looks for your clothes</h2><p>Choose a style, tap a look, and your piece drops into place. You only see looks that suit the photos you have.</p></div>
-  <div class="filters" id="filters" role="group" aria-label="Filter looks by style"><button class="chip" data-f="" aria-pressed="true">All</button><button class="chip" data-f="Clean" aria-pressed="false">Clean</button><button class="chip" data-f="Magazine" aria-pressed="false">Magazine</button><button class="chip" data-f="Bold" aria-pressed="false">Bold</button><button class="chip" data-f="Collage" aria-pressed="false">Collage</button></div></div>
-  <ul class="looks" id="grid">
-    <li data-s="Clean"><img src="img/hat_full.jpg" alt="Full photo look: one photo fills the whole post, with a short headline" width="720" height="900" loading="lazy"><span>Full photo<small>Clean</small></span></li>
-    <li data-s="Magazine"><img src="img/brown_cover.jpg" alt="Cover look: a dress photo set like a magazine cover under the shop name" width="720" height="900" loading="lazy"><span>Cover<small>Magazine</small></span></li>
-    <li data-s="Bold"><img src="img/green_poster.jpg" alt="Poster look: a green dress beside a strip of color, with a large headline" width="720" height="900" loading="lazy"><span>Poster<small>Bold</small></span></li>
-    <li data-s="Collage"><img src="img/green_scrap.jpg" alt="Scrapbook look: two photos of a green dress taped to paper like a scrapbook" width="720" height="900" loading="lazy"><span>Scrapbook<small>Collage</small></span></li>
-    <li data-s="Clean"><img src="img/terra_duo.jpg" alt="Two views look: the front and back of a belted dress side by side" width="720" height="900" loading="lazy"><span>Two views<small>Clean</small></span></li>
-    <li data-s="Magazine"><img src="img/brown_fabric.jpg" alt="Fabric close-up look: the fabric enlarged behind a photo of the whole dress" width="720" height="900" loading="lazy"><span>Fabric close-up<small>Magazine</small></span></li>
-    <li data-s="Bold"><img src="img/brown_colour.jpg" alt="Color block look: a dress cut out on a plain colored background" width="720" height="900" loading="lazy"><span>Color block<small>Bold</small></span></li>
-    <li data-s="Collage"><img src="img/linen_contact.jpg" alt="Contact sheet look: four photos of one linen dress like a film contact sheet" width="720" height="900" loading="lazy"><span>Contact sheet<small>Collage</small></span></li>
-    <li data-s="Clean"><img src="img/tan_frame.jpg" alt="Gallery look: a dress photo framed like a print on a gallery wall" width="720" height="900" loading="lazy"><span>Gallery<small>Clean</small></span></li>
-    <li data-s="Magazine"><img src="img/tan_page.jpg" alt="Editorial page look: a dress photo laid out like a magazine page with a line of text" width="720" height="900" loading="lazy"><span>Editorial page<small>Magazine</small></span></li>
-    <li data-s="Bold"><img src="img/green_arch.jpg" alt="Arch look: a green dress photo inside an arch shape" width="720" height="900" loading="lazy"><span>Arch<small>Bold</small></span></li>
-    <li data-s="Collage"><img src="img/linen_grid.jpg" alt="Photo grid look: one large and three small photos of the same linen dress" width="720" height="900" loading="lazy"><span>Photo grid<small>Collage</small></span></li>
-  </ul>
+<section class="white" id="looks"><div class="w">
+  <div class="head"><div><h2>Pick a look for every piece</h2><p>Tap one you like. We'll make it from your own shop.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="Filter looks by style"><button class="pill" data-f="" aria-pressed="true">All</button><button class="pill" data-f="Studio" aria-pressed="false">Studio</button><button class="pill" data-f="Clean" aria-pressed="false">Clean</button><button class="pill" data-f="Magazine" aria-pressed="false">Magazine</button><button class="pill" data-f="Bold" aria-pressed="false">Bold</button><button class="pill" data-f="Collage" aria-pressed="false">Collage</button></div></div>
+  <ul class="looks" id="grid"></ul>
 </div></section>
 
 <section id="how"><div class="w">
-  <h2>From Shopify to Instagram post in three steps</h2>
-  <ol class="steps"><li><b>1</b><h3>Paste your shop link</h3><p>We read the pieces, photos, prices and sizes that are already public in your Shopify store.</p></li><li><b>2</b><h3>Pick a look</h3><p>We suggest pieces to post today, with the picture and three captions ready. Keep our pick or choose another.</p></li><li><b>3</b><h3>Approve it</h3><p>Nothing goes out until you say yes. Take the finished picture and caption and post them yourself. Posting for you, now or at a time you choose, is in early access.</p></li></ol>
+  <div class="head"><div><h2>From Shopify to Instagram in three taps</h2></div></div>
+  <ol class="steps">
+    <li><div class="vis" aria-hidden="true"><div class="field">yourshop.com<b>Go</b></div></div><span class="n">STEP 1</span><h3>Paste your shop link</h3><p>We read the pieces, photos, prices and sizes already on your store.</p></li>
+    <li><div class="vis" aria-hidden="true"><div class="minis"><img src="img/looks/hero_spot.jpg" alt="" loading="lazy" width="720" height="900"><img src="img/looks/hero_cover.jpg" alt="" loading="lazy" width="720" height="900"><img src="img/looks/hero_swatch.jpg" alt="" loading="lazy" width="720" height="900"></div></div><span class="n">STEP 2</span><h3>Pick a look</h3><p>The picture and three captions are ready. Keep ours or choose another.</p></li>
+    <li><div class="vis" aria-hidden="true"><div class="ok-card"><div class="row"><img src="img/looks/hero_cover.jpg" alt="" loading="lazy" width="720" height="900"><span><b>Ready to post</b><br>Brown Tiered Mini Dress</span></div><div class="go"><span>Edit</span><span>Approve</span></div></div></div><span class="n">STEP 3</span><h3>Approve it</h3><p>Nothing goes out until you say yes.</p></li>
+  </ol>
 </div></section>
 
-<section class="paper"><div class="w two">
-  <div class="edit"><img src="img/green_arch.jpg" alt="Green dress in an arch layout" width="720" height="900" loading="lazy"><img src="img/green_poster.jpg" alt="The same green dress in a lilac poster layout" width="720" height="900" loading="lazy"></div>
-  <div><h2>Change anything you don't love</h2><ul class="list"><li><h3>The look</h3><p>Swap to another one with a tap.</p></li><li><h3>The photo</h3><p>Use a different shot of the same piece.</p></li><li><h3>The words</h3><p>Edit the headline and caption, or take the price off.</p></li><li><h3>Your colors and voice</h3><p>Set them once. New posts follow them.</p></li></ul></div>
-</div></section>
-
-<section class="wine"><div class="w two">
-  <div class="side"><h2>Checked before you ever see it</h2><p>A post that fails a check is held back and never shown to you as ready.</p></div>
-  <ul class="list"><li><h3>It's the right piece</h3><p>The picture, name and caption have to match the same product.</p></li><li><h3>It's still for sale</h3><p>Price and sizes are checked when the post is made, and again before it goes out.</p></li><li><h3>The whole piece shows</h3><p>No cut-off hems, and no words over the parts that matter.</p></li><li><h3>It isn't a repeat</h3><p>The same piece won't come up again within 14 days.</p></li></ul>
+<section class="white"><div class="w">
+  <div class="checks">
+    <div><h2>Checked before you see it</h2><p>A post that fails a check is held back.</p></div>
+    <ul><li><b>✓</b>The right piece</li><li><b>$</b>Still for sale, right price</li><li><b>⤢</b>The whole piece shows</li><li><b>↻</b>Not a repeat</li></ul>
+  </div>
 </div></section>
 
 <section id="guides"><div class="w">
-  <div class="top"><div><h2>Free guides for boutique owners</h2><p>Useful whether or not you ever use amodelfaces.</p></div></div>
-  <ul class="cards">
-    <li><a href="boutique-captions-for-instagram.html"><h3>Boutique captions for Instagram</h3></a><p>Captions sorted by dresses, denim, knits, fit, restocks and more. Tap to copy.</p></li>
-    <li><a href="how-to-post-shopify-products-on-instagram.html"><h3>How to post Shopify products on Instagram</h3></a><p>Five ways compared, with what each one asks of you.</p></li>
-    <li><a href="boutique-instagram-post-ideas.html"><h3>Boutique Instagram post ideas</h3></a><p>30 posts from photos you already have, and a month planned out.</p></li>
+  <div class="head"><div><h2>Free guides for boutique owners</h2></div></div>
+  <ul class="guides">
+    <li><a href="boutique-captions-for-instagram.html"><h3>Boutique captions for Instagram</h3><p>Sorted by dresses, denim, knits, fit and restocks. Tap to copy.</p><span>Read →</span></a></li>
+    <li><a href="how-to-post-shopify-products-on-instagram.html"><h3>How to post Shopify products on Instagram</h3><p>Five ways compared, with what each asks of you.</p><span>Read →</span></a></li>
+    <li><a href="boutique-instagram-post-ideas.html"><h3>Boutique Instagram post ideas</h3><p>30 posts from photos you already have.</p><span>Read →</span></a></li>
   </ul>
 </div></section>
 
-<section class="paper" id="questions"><div class="w faq"><h2>Questions</h2><div>
+<section class="white" id="questions"><div class="w faq"><h2>Questions</h2><div>
   <details><summary>What is amodelfaces?</summary><p>A tool for clothing boutiques on Shopify. It turns the product photos in your store into designed Instagram posts, each with three captions to choose from. You approve every post.</p></details>
   <details><summary>Do you change my clothes?</summary><p>No. We place, crop or cut out your own photos. The garment itself is never redrawn.</p></details>
   <details><summary>Will it post without asking me?</summary><p>No. You approve every post first.</p></details>
@@ -127,26 +184,70 @@ footer{border-top:1px solid var(--line);padding-block:28px;font-size:15px;color:
   <details><summary>What does it cost?</summary><p>Your first 3 posts are free. We'll show you the price before you pay for anything.</p></details>
 </div></div></section>
 
-<section id="join"><div class="w end">
-  <div><h2>See your own shop first</h2><p class="mut">Send us your shop link. We'll make 3 posts from your photos and email them to you.</p></div>
-  <div><form id="f" novalidate><label>Shop website<input name="shop" type="text" inputmode="url" autocomplete="url" placeholder="yourshop.com" required></label><label>Email<input name="email" type="email" autocomplete="email" placeholder="you@yourshop.com" required></label><p class="msg" id="msg" role="alert"></p><button class="btn" type="submit">Get 3 free posts</button><p class="fine">We use your email to send your posts and news about amodelfaces. <a href="privacy.html">Privacy</a></p></form>
-  <div class="ok" id="ok" role="status" hidden><b>Got it, thank you.</b>We'll email your 3 posts to you.</div></div>
+<section class="end"><div class="w">
+  <h2>See your own shop first</h2>
+  <p>Send your shop link. We'll make 3 posts from your photos and email them to you.</p>
+  <a class="btn" href="#get" data-open>Get 3 free posts <i>Free</i></a>
 </div></section>
 </main>
 <footer><div class="w"><span>© 2026 amodelfaces</span><span><a href="boutique-captions-for-instagram.html">Captions</a> · <a href="how-to-post-shopify-products-on-instagram.html">Shopify to Instagram</a> · <a href="boutique-instagram-post-ideas.html">Post ideas</a></span><span>Sample posts use demo photos, not a real shop.</span><span><a href="https://www.instagram.com/amodel.faces/">Instagram</a> · <a href="privacy.html">Privacy</a></span></div></footer>
+
+<div class="dock" id="dock"><a class="btn full" href="#get" data-open>Get 3 free posts <i>Free</i></a></div>
+
+<dialog id="get" aria-labelledby="gt">
+  <div class="dlg">
+    <button class="x" type="button" id="x" aria-label="Close">×</button>
+    <div id="ask">
+      <div class="pv" aria-hidden="true"><img src="img/looks/hero_spot.jpg" alt="" width="720" height="900"><img src="img/looks/hero_cover.jpg" alt="" width="720" height="900"><img src="img/looks/hero_swatch.jpg" alt="" width="720" height="900"></div>
+      <form id="f" novalidate>
+        <h2 id="gt">Get 3 free posts</h2>
+        <p class="sub" id="sub">We make them from your own shop photos and email them to you. No card.</p>
+        <label>Shop website<input name="shop" type="text" inputmode="url" autocomplete="url" placeholder="yourshop.com" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" placeholder="you@yourshop.com" required></label>
+        <p class="msg" id="msg" role="alert"></p>
+        <button class="btn full" type="submit">Send me my 3 posts</button>
+        <p class="fine">We only use your email to send your posts. <a href="privacy.html">Privacy</a></p>
+      </form>
+    </div>
+    <div class="done" id="ok" role="status" hidden><b>✓</b><h2>Got it, thank you</h2><p>We'll email your 3 posts to you.</p><button class="btn full" type="button" id="close2">Done</button></div>
+  </div>
+</dialog>
+
 <script>
 const FORM_ENDPOINT="https://formspree.io/f/xeakejvj"; // same inbox as the old waitlist
 const DEMO=new URLSearchParams(location.search).has("demo"); // ?demo shows the thank-you without sending anything
 const $=i=>document.getElementById(i),press=(box,b)=>box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+// the hero: one photo, many posts
+const HERO=[["cover","Cover","Go on, give it a spin. Sizes S, M and L."],["spot","Spotlight","Made for a twirl, and for Friday."],["swatch","Color card","That brown is everything this season."],["closeup","Near and far","Look at those tiers up close."],["poster","Poster","Made for a twirl. Go on."],["colour","Color block","One dress, all the swish."],["arch","Arch","Soft brown, easy shape."],["page","Editorial page","Go on, give it a spin."]];
+let at=0,auto=true,tm;const T=3200;
+$("picks").innerHTML=HERO.map(([k,n],i)=>`<button class="pill" data-i="${i}" aria-pressed="${!i}">${n}</button>`).join("");
+$("bar").innerHTML=HERO.map(()=>"<i></i>").join("");
+function show(i){at=i;const[k,n,c]=HERO[i],img=$("shot"),nx=img.cloneNode();nx.src=`img/looks/hero_${k}.jpg`;nx.alt=`The dress photo as a ${n} look post`;nx.className="in";img.after(nx);setTimeout(()=>img.remove(),500);nx.id="shot";img.id="";
+  $("capt").textContent=c;press($("picks"),$("picks").children[i]);const p=$("picks").children[i];$("picks").scrollTo({left:p.offsetLeft-$("picks").clientWidth/2+p.clientWidth/2,behavior:"smooth"});
+  [...$("bar").children].forEach((b,j)=>{b.className=j<i?"done":j===i&&auto?"on":j===i?"done":""});clearTimeout(tm);if(auto)tm=setTimeout(()=>show((at+1)%HERO.length),T)}
+$("picks").onclick=e=>{const b=e.target.closest("button");if(!b)return;auto=false;show(+b.dataset.i)};
+$("post").onclick=()=>{auto=false;show((at+1)%HERO.length)};
+$("bar").style.setProperty("--t",T+"ms");
+addEventListener("load",()=>{HERO.forEach(([k])=>{new Image().src=`img/looks/hero_${k}.jpg`});if(matchMedia("(prefers-reduced-motion: reduce)").matches)auto=false;else{$("bar").children[0].className="on";tm=setTimeout(()=>show(1),T)}});
+// the looks
+const LOOKS=[["horizon","Horizon","Studio"],["spot","Spotlight","Studio"],["archive","Archive","Studio"],["swatch","Color card","Studio"],["full","Full photo","Clean"],["frame","Gallery","Clean"],["duo","Two views","Clean"],["cover","Cover","Magazine"],["page","Editorial page","Magazine"],["fabric","Fabric close-up","Magazine"],["closeup","Near and far","Magazine"],["mono","Black and white","Magazine"],["colour","Color block","Bold"],["arch","Arch","Bold"],["poster","Poster","Bold"],["grid","Photo grid","Collage"],["contact","Contact sheet","Collage"],["scrap","Scrapbook","Collage"],["inset","Inset","Collage"]];
+$("grid").innerHTML=LOOKS.map(([k,n,s])=>`<li data-s="${s}"><button type="button" data-open data-look="${n}"><figure><img src="img/looks/${k}.jpg" alt="${n} look: a demo dress as an Instagram post" width="600" height="750" loading="lazy"></figure><span>${n}</span></button></li>`).join("");
 $("filters").onclick=e=>{const b=e.target.closest("button");if(!b)return;press($("filters"),b);document.querySelectorAll("#grid li").forEach(l=>l.hidden=!!b.dataset.f&&l.dataset.s!==b.dataset.f)};
-$("picks").onclick=e=>{const b=e.target.closest("button");if(!b)return;press($("picks"),b);const n=$("big").cloneNode();n.className="new";n.src=`img/brown_${b.dataset.k}.jpg`;n.alt=`The dress photo in the ${b.textContent} look`;$("big").replaceWith(n)};
-addEventListener("load",()=>["colour","poster","arch"].forEach(k=>{new Image().src=`img/brown_${k}.jpg`}));
+// the pop-up
+let look="";const dlg=$("get");
+document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(!o)return;e.preventDefault();look=o.dataset.look||"";
+  $("sub").textContent=look?`We'll make your 3 posts in the ${look} look, from your own shop photos, and email them to you. No card.`:"We make them from your own shop photos and email them to you. No card.";
+  dlg.showModal();setTimeout(()=>$("f").shop.focus(),60)});
+const shut=()=>dlg.close();$("x").onclick=shut;$("close2").onclick=shut;dlg.addEventListener("click",e=>{if(e.target===dlg)shut()});
+if(location.hash==="#get")addEventListener("load",()=>dlg.showModal());
 $("f").onsubmit=async e=>{e.preventDefault();const f=e.target,shop=f.shop.value.trim(),email=f.email.value.trim(),bad=(i,t)=>{$("msg").textContent=t;i.focus()};
   if(!/^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i.test(shop))return bad(f.shop,"Enter your shop website, for example yourshop.com.");
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return bad(f.email,"Enter an email we can send your posts to.");
   const b=f.querySelector("button");$("msg").textContent="";b.disabled=true;b.textContent="Sending…";
-  try{if(!DEMO){const r=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({email,shop,source:"3 free posts"})});if(!r.ok)throw 0}f.hidden=true;$("ok").hidden=false}
-  catch{$("msg").textContent="That didn't send. Please try again in a minute.";b.disabled=false;b.textContent="Get 3 free posts"}};
+  try{if(!DEMO){const r=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({email,shop,look,source:"3 free posts"})});if(!r.ok)throw 0}$("ask").hidden=true;$("ok").hidden=false}
+  catch{$("msg").textContent="That didn't send. Please try again in a minute.";b.disabled=false;b.textContent="Send me my 3 posts"}};
+// the phone button hides while the big buttons are on screen
+const io=new IntersectionObserver(es=>{const seen=es.some(x=>x.isIntersecting);$("dock").classList.toggle("away",seen)},{threshold:.4});document.querySelectorAll(".end .btn").forEach(b=>io.observe(b));
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "fe14d909e4284be79310696772ba066b"}'></script>
 </body>
